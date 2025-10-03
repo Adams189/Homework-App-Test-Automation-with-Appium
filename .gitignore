@@ -1,0 +1,27 @@
+# Maven
+/target/
+!.mvn/wrapper/mvnw
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Local config with sensitive data
+src/main/resources/config.properties
+
+# Others
+.vscode/

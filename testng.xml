@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AppiumTestSuite" verbose="1" parallel="false">
+    <test name="AppiumTests">
+        <classes>
+            <class name="com.homework.tests.LoginTests"/>
+            <!-- Add more test classes here -->
+        </classes>
+    </test>
+</suite>
